@@ -23,7 +23,7 @@ function App() {
   }, [darkMode])
 
   return (
-    <div className={`${darkMode ? "dark bg-black text-white" : "bg-slate-50 text-slate-900"} min-h-screen transition duration-500`}>
+    <div className={`${darkMode ? "dark bg-gray-900 text-white" : "bg-white text-gray-900"} min-h-screen transition duration-500`}>
 
       <Navbar
         darkMode={darkMode}

@@ -37,10 +37,10 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="max-w-7xl mx-auto px-6 py-24 border-t border-gray-200 dark:border-gray-800 bg-slate-100 dark:bg-black/20"
+      className="max-w-7xl mx-auto px-6 py-24 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-900/50"
     >
       <div className="flex items-center gap-4 mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold">
+        <h2 className="text-4xl md:text-5xl font-black text-gray-900 dark:text-white tracking-tight">
           Projects
         </h2>
       </div>
