@@ -10,7 +10,7 @@ import Footer from "./components/Footer"
 
 function App() {
 
-  const [darkMode, setDarkMode] = useState(true)
+  const [darkMode, setDarkMode] = useState(false)
 
   useEffect(() => {
 

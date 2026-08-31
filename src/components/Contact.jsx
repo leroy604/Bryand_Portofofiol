@@ -65,7 +65,7 @@ function Contact() {
               value={name}
               onChange={(event) => setName(event.target.value)}
               required
-              className="mt-2 w-full rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 px-4 py-3 text-gray-900 dark:text-white outline-none transition focus:border-purple-500 dark:focus:border-purple-400"
+              className="mt-2 w-full rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 px-4 py-3 text-gray-900 dark:text-white outline-none transition focus:border-slate-400 dark:focus:border-slate-300"
             />
           </label>
 
@@ -76,7 +76,7 @@ function Contact() {
               value={email}
               onChange={(event) => setEmail(event.target.value)}
               required
-              className="mt-2 w-full rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 px-4 py-3 text-gray-900 dark:text-white outline-none transition focus:border-purple-500 dark:focus:border-purple-400"
+              className="mt-2 w-full rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 px-4 py-3 text-gray-900 dark:text-white outline-none transition focus:border-slate-400 dark:focus:border-slate-300"
             />
           </label>
 
@@ -87,13 +87,13 @@ function Contact() {
               onChange={(event) => setMessage(event.target.value)}
               required
               rows={6}
-              className="mt-2 w-full rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 px-4 py-3 text-gray-900 dark:text-white outline-none transition focus:border-purple-500 dark:focus:border-purple-400"
+              className="mt-2 w-full rounded-2xl border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 px-4 py-3 text-gray-900 dark:text-white outline-none transition focus:border-slate-400 dark:focus:border-slate-300"
             />
           </label>
 
           <button
             type="submit"
-            className="w-full bg-purple-600 hover:bg-purple-700 text-white px-6 py-4 rounded-2xl font-semibold transition"
+            className="w-full bg-slate-700 hover:bg-slate-800 text-white px-6 py-4 rounded-2xl font-semibold transition"
           >
             Send Message
           </button>

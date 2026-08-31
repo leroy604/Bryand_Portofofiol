@@ -19,7 +19,7 @@ function About() {
       <div className="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <p className="text-gray-700 dark:text-gray-300 leading-8 text-lg">
-            I am a passionate developer building modern, responsive web, mobile, and backend applications.
+            I am a 5th-year engineering student at IST Saint Jean and a passionate developer building modern, responsive web, mobile, and backend applications.
           </p>
 
           <p className="text-gray-700 dark:text-gray-300 leading-8 text-lg mt-6">
@@ -63,6 +63,14 @@ function About() {
 
             <div className="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 p-4 rounded-2xl text-gray-900 dark:text-gray-100 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors">
               Flutter
+            </div>
+
+            <div className="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 p-4 rounded-2xl text-gray-900 dark:text-gray-100 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors">
+              Tailwind CSS
+            </div>
+
+            <div className="bg-gray-50 dark:bg-gray-700 border border-gray-200 dark:border-gray-600 p-4 rounded-2xl text-gray-900 dark:text-gray-100 hover:bg-gray-100 dark:hover:bg-gray-600 transition-colors">
+              Git
             </div>
           </div>
         </div>
